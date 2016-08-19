@@ -5,7 +5,7 @@
      3. 协助运营同学统计智选物流相关数据。
 
 ##  三台合一
-      1. 完成三台合一发布上线、使用说明文档编写。
+      1. 完成三台合一发布上线、使用说明[文档](http://gitlab.alibaba-inc.com/formula/pub/wikis/formulaCnwork)编写。
       2. 协助仓储、fcw、服务平台同学接入小二工作台。
       3. 完成Formula地址库升级，发布上线。
 
